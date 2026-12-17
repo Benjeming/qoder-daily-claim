@@ -1,0 +1,10 @@
+credentials.json
+machine_id
+state.json
+logs/
+checkin-logs/
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+.DS_Store
