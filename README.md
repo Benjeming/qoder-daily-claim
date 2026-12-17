@@ -28,7 +28,7 @@
 ### 1. 获取代码
 
 ```bash
-git clone https://github.com/<你的GitHub用户名>/qoder-daily-claim.git
+git clone https://github.com/Benjeming/qoder-daily-claim.git
 cd qoder-daily-claim
 chmod 700 claim.py
 ```
